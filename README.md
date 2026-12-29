@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Tri Wahyu Sungkowo 👋
 
-<!--
-**jaguarindonesia/jaguarindonesia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Engineer & AI Researcher** from Cilacap, Indonesia — M.Kom (Informatics Engineering, AI concentration) at Universitas Dian Nuswantoro, and founder of **JAGUAR Indonesia**, an AI & technology YouTube channel.
 
-Here are some ideas to get you started:
+I build modular Python/PyTorch research code, evaluate AI-generated code for correctness and edge cases, and explain AI in plain language to a wide audience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research focus
+
+- Multimodal deep learning (cross-modal attention, cold-start prediction)
+- Image restoration & dehazing (diffusion models, efficient transformers)
+- Indonesian information retrieval (dense retrieval, reranking, LoRA fine-tuning)
+
+> First author of 4 papers under peer review (incl. 2 at Q1 journals) and peer reviewer for *Neural Computing and Applications* (Springer).  
+> **Research code and data will be released here upon paper acceptance.**
+
+## 🛠️ Tech stack
+
+**Languages:** Python · JavaScript · HTML/CSS  
+**ML/AI:** PyTorch · TensorFlow · Hugging Face · LangChain · LoRA · RAG  
+**Tools:** Google Colab · Jupyter · Kaggle · VS Code · Git · Streamlit · React · Tailwind CSS  
+**AI assistants:** Claude Code · Gemini · Grok · DeepSeek
+
+## 🚀 Projects
+
+| Project | Description | Status |
+|---|---|---|
+| [chef-maestro](https://github.com/jaguarindonesia/chef-maestro) | RAG cooking assistant — Streamlit + Gemini + ChromaDB over an Indonesian recipe knowledge base | Public |
+| VIRCLUE | AI-powered video popularity analysis platform, built on my own research model | Private (coming soon) |
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/tri-wahyu-sungkowo-7960713a0/) · [ORCID](https://orcid.org/0009-0004-7608-4826) · jaguarindonesia22@gmail.com
+
+*Open to remote contract work in AI code evaluation and AI training.*
